@@ -1,0 +1,31 @@
+{
+  "expo": {
+    "name": "Karino",
+    "slug": "karino",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "scheme": "karino",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#09090b"
+    },
+    "ios": {
+      "bundleIdentifier": "com.karinakkz.karino"
+    },
+    "android": {
+      "package": "com.karinakkz.karino"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "react-native-purchases",
+        {
+          "apiKey": "YOUR_REVENUECAT_PUBLIC_KEY"
+        }
+      ]
+    ]
+  }
+}
